@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " D ",
+  "SDS",
+  " T "
+ ],
+ "key": {
+  "D": {
+   "item": "minecraft:diamond"
+  },
+  "S": {
+   "item": "fatepaths:soul_shard"
+  },
+  "T": {
+   "item": "minecraft:stick"
+  }
+ },
+ "result": {
+  "id": "fatepaths:rune_blade",
+  "count": 1
+ }
+}

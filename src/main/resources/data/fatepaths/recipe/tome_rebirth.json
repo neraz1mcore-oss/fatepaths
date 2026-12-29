@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "SGS",
+  "SBS",
+  "SGS"
+ ],
+ "key": {
+  "S": {
+   "item": "fatepaths:soul_shard"
+  },
+  "G": {
+   "item": "minecraft:gold_ingot"
+  },
+  "B": {
+   "item": "minecraft:book"
+  }
+ },
+ "result": {
+  "id": "fatepaths:tome_rebirth",
+  "count": 1
+ }
+}

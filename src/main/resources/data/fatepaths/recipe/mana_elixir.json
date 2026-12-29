@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " L ",
+  "AGA",
+  " A "
+ ],
+ "key": {
+  "L": {
+   "item": "minecraft:lapis_lazuli"
+  },
+  "A": {
+   "item": "minecraft:glass"
+  },
+  "G": {
+   "item": "minecraft:glow_berries"
+  }
+ },
+ "result": {
+  "id": "fatepaths:mana_elixir",
+  "count": 3
+ }
+}
